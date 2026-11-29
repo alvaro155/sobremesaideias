@@ -24,22 +24,17 @@
   ],
   "projects": [
     {
-      "id": "1 ",
-      "title": "The Track - Teaser",
-      "videoUrl": "https://vimeo.com/1243995871/07d18f861a?share=copy"
-    },
-    {
-      "id": "2",
+      "id": "1",
       "title": "Coloreti Remedinho",
       "videoUrl": "https://vimeo.com/1236209667/9052823c8b?share=copy"
     },
     {
-      "id": "3",
+      "id": "2",
       "title": "Salmo 91",
       "videoUrl": "https://vimeo.com/1198227642/cbabcc5f9a "
     },
     {
-      "id": "4",
+      "id": "3",
       "title": "Business Ethics Summit - 2026",
       "videoUrl": "https://vimeo.com/1202221874/5450563ceb"
     }
