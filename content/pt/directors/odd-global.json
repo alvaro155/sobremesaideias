@@ -24,11 +24,6 @@
   ],
   "projects": [
     {
-      "id": "1",
-      "title": "Why Christchurch?",
-      "videoUrl": "https://vimeo.com/1254021225/3da8c8f60d?share=copy&fl=sv&fe=ci"
-    },
-    {
       "id": "2",
       "title": "Coloreti Remedinho",
       "videoUrl": "https://vimeo.com/1236209667/9052823c8b?share=copy"
@@ -42,6 +37,11 @@
       "id": "4",
       "title": "Business Ethics Summit - 2026",
       "videoUrl": "https://vimeo.com/1202221874/5450563ceb"
+    },
+    {
+      "id": "1",
+      "title": "Why Christchurch?",
+      "videoUrl": "https://vimeo.com/1254021225/3da8c8f60d?share=copy&fl=sv&fe=ci"
     }
   ]
 }
